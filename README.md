@@ -1,6 +1,7 @@
 # SmartCoffee
 
 > Café que conecta pessoas.
+
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/SmartCoffee)
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/SmartCoffee)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/SmartCoffee)
