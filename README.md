@@ -1,6 +1,7 @@
 # SmartCoffee
 
 > Café que conecta pessoas.
+![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/SmartCoffee)
 
 O **SmartCoffee** é uma landing page responsiva para uma cafeteria fictícia que combina identidade visual acolhedora, apresentação de produtos e uma experiência simples de navegação. O projeto foi desenvolvido como prática de HTML e CSS, trabalhando estrutura semântica, organização de seções, imagens e responsividade.
 
