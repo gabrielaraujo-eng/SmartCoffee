@@ -32,18 +32,6 @@ O layout usa uma paleta inspirada em café, com tons de marrom, creme e laranja,
 - Media queries
 - Google Fonts — Inter
 
-## Como executar
-
-O projeto não exige instalação de dependências ou servidor de aplicação. Basta abrir o arquivo [`index.html`](./index.html) em um navegador.
-
-Para executar com um servidor local, na pasta do projeto use:
-
-```bash
-python3 -m http.server 8000
-```
-
-Depois acesse [http://localhost:8000](http://localhost:8000).
-
 ## Estrutura
 
 ```text
